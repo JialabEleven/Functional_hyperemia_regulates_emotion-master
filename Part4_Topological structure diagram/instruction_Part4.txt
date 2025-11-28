@@ -1,0 +1,1 @@
+Code 'Heat' is used to transform the distribution map into heat map. 
